@@ -1,4 +1,4 @@
-# 🅿️ Système de Parking IA
+# SmartParking
 
 Système automatique de gestion de stationnement par détection et lecture de plaques via un modèle IA.
 ## Contexte et définition du problème
